@@ -1,1 +1,1 @@
-Welcome to the university-map wiki!
+[1. Настройка-среды](https://github.com/SevenLines/university-map/wiki/Настройка-среды)
