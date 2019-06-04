@@ -1,5 +1,3 @@
-## Установка python
-
 Первое что надо сделать это установить python, для этого будем использовать miniconda
 
 Идем сюда [https://docs.conda.io/en/latest/miniconda.html](https://docs.conda.io/en/latest/miniconda.html)
