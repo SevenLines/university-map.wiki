@@ -13,3 +13,9 @@
 [6. Запускаем клиент вместе с сервером](https://github.com/SevenLines/university-map/wiki/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D0%BC-%D0%BA%D0%BB%D0%B8%D0%B5%D0%BD%D1%82-%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5-%D1%81-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%BE%D0%BC)
 
 [7. Установка и настройка Visual Studio Code](https://github.com/SevenLines/university-map/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-Visual-Studio-Code)
+
+***
+
+# Тестирование
+
+[Запускаем тесты](https://github.com/SevenLines/university-map/wiki/%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D0%BC-%D1%82%D0%B5%D1%81%D1%82%D1%8B)
