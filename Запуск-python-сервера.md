@@ -65,6 +65,7 @@ pyodbc==4.0.26 # драйвер для подключения к MSSQL серв�
 Для этого находясь в папке server пишем команду:
 
 ```
+conda config --add channels conda-forge
 conda install --file requirements.txt
 ```
 
