@@ -79,6 +79,12 @@ conda install --file requirements.txt
 
 ![Imgur](https://i.imgur.com/m1lDMZz.png)
 
+почему то один пакет не ставится через конду, так что его приходится ставить через pip
+
+```
+pip install -r requirements.txt
+```
+
 теперь можно попробовать запустить проект. пишем:
 
 ```
