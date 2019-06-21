@@ -18,6 +18,7 @@
 
 # Pycharm
 [1. Установка и настройка Pycharm](https://github.com/SevenLines/university-map/wiki/Установка-и-настройка-Pycharm)
+[2. Настройка под проект и особенности работы](https://github.com/SevenLines/university-map/wiki/Настройка-под-проект-и-особенности-работы)
 
 # Разработка
 
