@@ -43,5 +43,7 @@
 Так как Pycharm создал изолированную среду, надо снова установить все пакеты. Для этого открываем терминал (консоль) прям из pycharm:
 
 ![Imgur](https://i.imgur.com/tRdSYHb.png)
+
 ```
 conda install --file server\requirements.txt
+```
