@@ -47,3 +47,43 @@
 ```
 conda install --file server\requirements.txt
 ```
+
+и устанавливаем по старинке.
+
+Теперь добавляем конфигурации для запуска проекта.
+
+![Imgur](https://i.imgur.com/muiYEBs.png)
+
+кликаем +, затем выбираем Python
+
+![Imgur](https://i.imgur.com/5ZkCCQq.png)
+
+меняем два поля, в одном указываем путь к app_server.py, в другом добавляем FLASK_DEBUG=True
+
+![Imgur](https://i.imgur.com/0CPgmUf.png)
+
+Жмем Ok и пробуем запустить
+
+![Imgur](https://i.imgur.com/OQqQaaP.png)
+
+если все хорошо, внизу откроется терминал с выводом сервера. Можно сходить на [http://localhost:8000](http://localhost:8000) и убедиться что там что-то отображается.
+
+Теперь такую же конфигурацию надо сделать для npm. Тут все еще быстрее. Жмем 
+
+![Imgur](https://i.imgur.com/RBKqKtN.png)
+
+![Imgur](https://i.imgur.com/EcMohl7.png)
+
+правим два поля и жмем ок
+
+![Imgur](https://i.imgur.com/6dLcbxd.png)
+
+запускаем
+
+![Imgur](https://i.imgur.com/bBfZ64v.png)
+
+теперь если запущен и фронт и бэк будет видно две зеленых точечки под названиями наших команд
+
+![Imgur](https://i.imgur.com/tEqBv7R.png)
+
+Теперь можно сходить на [http://localhost:8080](http://localhost:8080) и убедится что там все работает
