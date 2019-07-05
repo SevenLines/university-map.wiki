@@ -124,3 +124,39 @@ onAuditoryClicked(data: any) {
     this.clickedAuditory = data.auditory;
 }
 ```
+
+## Обращение к flask серверу
+
+Для отправки запроса на сервер надо использовать библиотчеку axios
+
+1. Сначала надо подключить вверху 
+
+```javascript
+import axios from 'axios';
+```
+
+там где все импорты идут
+
+2. Далее можно сформировать запрос и отправить его как реакцию на клик
+
+```javascript
+onAuditoryClicked(data: any) {
+    // при клике меням значение свойства
+    axios.get("/api/auditories/statistic", {
+        params: {
+            auditory_id: data.auditory.id,
+        }
+    }).then(r => {
+        // выведим результат в коносль, консоль открывается через F12
+        console.log(r.data);
+        console.log(r.data[0].count)
+        console.log(r.data[0].para)
+    })
+}
+```
+
+увидим что-то в этом роде
+
+![Imgur](https://i.imgur.com/F6xmTYW.png)
+
+Таким образом мы можем привязать результат к какой-нибудь новое переменной и что-нибудь с ним поделать
