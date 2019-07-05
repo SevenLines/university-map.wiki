@@ -1,3 +1,5 @@
+## Работа с событиями
+
 Допустим нам надо привязать реакцию на клик по аудитории. Так как у нас все разбито на независимые компоненты будем работать в файле **client\src\components\Auditory.vue**
 
 ![Imgur](https://i.imgur.com/NptQRHV.png)
@@ -68,5 +70,57 @@ onAuditoryClicked(data: any) {
         // вывод алерта
         alert(`Hello auditory ${data.id} with database id=${data.auditory.id} and name=${data.auditory.title}`);
     }
+}
+```
+
+собственное добавил это тут
+https://github.com/SevenLines/university-map/commit/f54366870a2d9b65e15e16857043ca48b7b46a84
+
+## Работа с разметкой
+
+В vue если хочется чтобы что-то менялось в разметка надо создавать свойства и значения этих свойств выводить. Например я хочу чтобы у меня по клику на аудиторию в левом верохнем углу выводилось название аудитории. Делаю я это так.
+
+1. Создадим свойство clickedAuditory
+
+```javascript
+export default class App extends Vue {
+    // ...
+    teacherFilter: string = "";
+
+    // создали свойство, указываем:
+    // название: допустимые типы (AuditoryItem или null) = начальное значение
+    clickedAuditory: AuditoryItem | null = null;
+    // ...
+}
+```
+
+2. Теперь в разметке укажем где его отображать
+
+```html
+<template>
+    <div id="app" style="height: 100%;">
+        <div style="display: flex; flex-direction: column; height: 100%">
+            <div style="display: flex; padding: 0.5em 1em">
+                <div style="display: flex">
+                    <!-- добавил вывод значения поля, заодно проверяю что оно не null -->
+                    <div v-if="clickedAuditory">
+                        {{clickedAuditory.title}}
+                    </div>
+                    <!-- ... -->
+                </div>
+                <!-- ... -->
+            </div>
+            <!-- ... -->
+        </div>
+    </div>
+</template>
+```
+
+3. Ну и собственно добавим изменение значения, для этого отредактируем метод реакции клика на аудиторию
+
+```
+onAuditoryClicked(data: any) {
+    // просто при клике меням значение свойства
+    this.clickedAuditory = data.auditory;
 }
 ```
