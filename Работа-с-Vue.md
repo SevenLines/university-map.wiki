@@ -42,7 +42,7 @@ get auditory(): AuditoryItem | null {
 
 Там в методе create мы подключаем обработчик события к шине EventBus
 
-```
+```javascript
 created() {
     this.fetchAuditories();
     this.fetchTeachers();
@@ -57,7 +57,7 @@ created() {
 
 ну и логично добавить собственно сам обработчик метода 
 
-```
+```javascript
 // метода который будет вызываться по событию auditoryClicked
 // так как тут используется TypeScript то надо указывать тип,
 // чтобы не мучаться с типами можно просто указывать any
