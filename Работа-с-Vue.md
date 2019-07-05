@@ -64,7 +64,9 @@ created() {
 onAuditoryClicked(data: any) {
     // чтобы вывести в консоли содержимое data
     console.log(data)
-    // вывод алерта
-    alert(`Hello auditory ${data.id} with database id=${data.auditory.id} and name=${data.auditory.title}`);
+    if (data.auditory) {
+        // вывод алерта
+        alert(`Hello auditory ${data.id} with database id=${data.auditory.id} and name=${data.auditory.title}`);
+    }
 }
 ```
